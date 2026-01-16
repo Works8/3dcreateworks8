@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>Shop – 3DCreateWorks</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>3DCreateWorks</h1>
+  <nav>
+    <a href="index.html">Start</a>
+    <a href="shop.html">Shop</a>
+  </nav>
+</header>
+
+<h2 class="center">Shop</h2>
+
+<div class="categories">
+  <button>Deko</button>
+  <button>Ersatz & Tuning</button>
+  <button>Kerzenhalter</button>
+  <button>Haushalt</button>
+  <button>Küche</button>
+  <button>Bad</button>
+  <button>Wohnzimmer</button>
+  <button>Home Design</button>
+</div>
+
+<div class="products">
+  <div class="product">
+    <img src="https://via.placeholder.com/300" alt="Produkt">
+    <h3>3D Kerzenhalter – Modern</h3>
+    <p>29,00 €</p>
+
+    <!-- PayPal Platzhalter -->
+    <a class="buy-button" href="#">Jetzt kaufen (PayPal)</a>
+  </div>
+
+  <div class="product">
+    <img src="https://via.placeholder.com/300" alt="Produkt">
+    <h3>Deko Vase – Geometrisch</h3>
+    <p>39,00 €</p>
+    <a class="buy-button" href="#">Jetzt kaufen (PayPal)</a>
+  </div>
+</div>
+
+<footer>
+  <p>© 2026 3DCreateWorks</p>
+</footer>
+
+</body>
+</html>

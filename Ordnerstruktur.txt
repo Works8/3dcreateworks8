@@ -1,0 +1,10 @@
+3DCreateWorks/
+│
+├─ index.html
+├─ shop.html
+│
+├─ css/
+│   └─ style.css
+│
+└─ js/
+    └─ products.js

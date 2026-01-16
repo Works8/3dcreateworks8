@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8">
+  <title>3DCreateWorks – 3D gedruckte Designs</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<header>
+  <h1>3DCreateWorks</h1>
+  <nav>
+    <a href="index.html">Start</a>
+    <a href="shop.html">Shop</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h2>3D gedruckte Produkte für dein Zuhause</h2>
+  <p>Deko, Haushalt, Home Design & mehr</p>
+  <a class="button" href="shop.html">Jetzt entdecken</a>
+</section>
+
+<footer>
+  <p>© 2026 3DCreateWorks</p>
+</footer>
+
+</body>
+</html>
